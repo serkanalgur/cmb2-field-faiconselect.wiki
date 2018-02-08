@@ -1,1 +1,3 @@
 Welcome to the cmb2-field-faiconselect wiki!
+
+Read [How To](https://github.com/serkanalgur/cmb2-field-faiconselect/wiki/How-To) Page...
